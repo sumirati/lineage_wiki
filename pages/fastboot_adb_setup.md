@@ -40,6 +40,8 @@ Google hosts zips including only `adb` and `fastboot`. You can set these up for 
 2. Add `/opt/homebrew/bin` to `PATH` by following "Next steps" listed at the end of installation output.
 3. Install `android-platform-tools` by running the following command: `brew install --cask android-platform-tools`.
 
+If you are using MacPorts, you can install `android-platform-tools` by running the following command: `sudo port install android-platform-tools`. More about MacPorts on their [webpage](https://www.macports.org).
+
 ### On Linux
 1. Download the [Linux zip](https://dl.google.com/android/repository/platform-tools-latest-linux.zip) from Google.
 2. Extract it somewhere - for example, `~/adb-fastboot`.
